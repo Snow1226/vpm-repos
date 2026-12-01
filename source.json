@@ -13,7 +13,6 @@
     },
     "bannerUrl":"banner.png",
     "githubRepos":[
-        "Snow1226/PhysicsConverter",
-        "Snow1226/ImitatedPhysics"
-    ],
+        "Snow1226/PhysicsConverter"
+    ]
 }
